@@ -1,0 +1,11 @@
+|-- .gitignore
+|-- .ipynb_checkpoints
+    |-- app-checkpoint.py
+    |-- Swiggy Sales Analysis-checkpoint.ipynb
+|-- app.py
+|-- README.md
+|-- requirements.txt
+|-- Swiggy Sales Analysis.ipynb
+|-- swiggy_data.xlsx
+|-- swiggy_model.pkl
+|-- ~$swiggy_data.xlsx
